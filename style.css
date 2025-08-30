@@ -1,0 +1,61 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+.instruction {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.letters {
+  margin: 20px auto;
+  width: 80%;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: lightgreen;
+}
+
+button:disabled {
+  background: gray;
+  color: #222;
+  cursor: not-allowed;
+}
+
+.question {
+  font-size: 20px;
+  margin: 20px 0;
+  color: lightgreen;  /* 👈 highlight clue so it’s clearly visible */
+}
+
+.word {
+  font-size: 32px;
+  letter-spacing: 12px;
+  margin-top: 10px;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 22px;
+}
